@@ -1,0 +1,8 @@
+imageio-ffmpeg
+tkinterdnd2
+ttkbootstrap
+pillow
+qrcode
+pyzbar
+requests
+winotify
